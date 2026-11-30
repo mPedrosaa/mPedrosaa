@@ -2,7 +2,7 @@
 
 # Miguel Pedrosa
 
-**Informatics Engineering student @ ISEP**
+**Informatics Engineering student @ Instituto Superior de Engenharia do Porto (ISEP) · Technical University of Porto**
 
 This is my institutional account · Main account: [@AngreeCloud](https://github.com/AngreeCloud)
 
